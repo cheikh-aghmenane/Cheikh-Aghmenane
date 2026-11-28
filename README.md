@@ -1,5 +1,7 @@
 # 💫 About Me:
-Je suis étudiant en cybersécurité, passionné par la sécurité des réseaux, le hacking éthique et la programmation. J’aime explorer les nouvelles technologies, résoudre des problèmes techniques et approfondir mes connaissances. Je développe continuellement mes compétences à travers des projets pratiques et l’apprentissage autonome. Mon objectif est de devenir un expert en cybersécurité et de contribuer à la protection du monde numérique.<br>
+I am a third-year Bachelor’s student in Cybersecurity, passionate about Network Security, Ethical Hacking, and Programming. I enjoy exploring new technologies, solving technical challenges, and expanding my knowledge. I continuously develop my technical skills through hands-on projects and practical learning.
+
+My goal is to become a cybersecurity expert and contribute to building a safer digital world.<br>
 
 
 ## 🌐 Socials:
