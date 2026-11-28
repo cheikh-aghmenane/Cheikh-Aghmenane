@@ -1,6 +1,5 @@
 # 💫 About Me:
 I am a third-year Bachelor’s student in Cybersecurity, passionate about Network Security, Ethical Hacking, and Programming. I enjoy exploring new technologies, solving technical challenges, and expanding my knowledge. I continuously develop my technical skills through hands-on projects and practical learning.
-
 My goal is to become a cybersecurity expert and contribute to building a safer digital world.<br>
 
 
