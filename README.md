@@ -18,6 +18,10 @@ GMAIL:mailto:cheikhaghmenan@gmail.com
       <b>Fortinet NSE 1</b><br><br>
       <img src="./NSE1_Certified.jpg" width="300">
     </td>
+     <td align="center">
+      <b>Fortinet NSE 1</b><br><br>
+      <img src="./NSE2_Certified.jpg" width="300">
+    </td>
     <td align="center">
       <b>Cisco Networking</b><br><br>
       <img src="./Certificate_Cisco_Networking.jpg" width="300">
